@@ -59,7 +59,12 @@ h2{font-size:32px;margin-bottom:40px}
 .set{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;padding:28px 32px;margin-top:56px;border-radius:0}
 .set b{color:var(--green);font-size:22px}.set span:last-child{margin-left:auto}
 .info dt{font-weight:500}
-@media(max-width:680px){.hero,.cols{grid-template-columns:1fr}.hero{padding-top:24px;gap:0}.hero div{padding-bottom:32px}.top{background:#fff}.hero{padding-bottom:0}.hero figure{margin:0 -24px}figcaption{padding:0 24px}section{padding:64px 0}.info div{grid-template-columns:88px 1fr}}
+.hero img{object-position:60% 70%}
+.menu-cols{align-items:center}.menu-cols figure{margin:0}.menu-cols img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 100%}
+.lists{display:grid;gap:40px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:64px}.gallery figure{margin:0}.gallery img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}.gallery img[src^="carrot"]{object-position:50% 85%}.gallery figcaption{font-size:17px;text-align:center;margin-top:12px;padding:0}
+.note{font-size:13px;text-align:right;margin:8px 0 0}
+@media(max-width:680px){.gallery{grid-template-columns:1fr;gap:32px;margin-top:48px}.gallery img{aspect-ratio:4/3}.hero,.cols{grid-template-columns:1fr}.hero{padding-top:24px;gap:0}.hero div{padding-bottom:32px}.top{background:#fff}.hero{padding-bottom:0}.hero figure{margin:0 -24px}figcaption{padding:0 24px}section{padding:64px 0}.info div{grid-template-columns:88px 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -68,20 +73,24 @@ h2{font-size:32px;margin-bottom:40px}
 <header class="wrap"><b>カフェ TANAJA</b><nav aria-label="メニュー"><a href="#menu">紅茶とケーキ</a><a href="#info">お店の情報</a></nav></header>
 <div class="wrap hero">
 <div><h1><span>紅茶とケーキで、</span><span>英国式のひととき。</span></h1><p>大阪で楽しむ、英国スタイルの紅茶とケーキのカフェです。</p><a class="btn" href="#info">営業時間と場所を見る</a></div>
-<figure><img src="tea.jpg" width="1400" height="1851" alt="花柄のカップに入った紅茶と、花柄のお皿にのったケーキ"><figcaption>写真はイメージです</figcaption></figure>
+<figure><img src="teapot.jpg" width="1400" height="2100" alt="バラ柄のティーポットから、花柄のカップに紅茶を注ぐところ"><figcaption>写真はイメージです</figcaption></figure>
 
 
 
 </div></div>
 <main>
-<section id="menu"><div class="wrap"><h2>紅茶とケーキ</h2><div class="cols">
+<section id="menu"><div class="wrap"><h2>紅茶とケーキ</h2><div class="cols menu-cols"><figure><img src="victoria-cake.jpg" width="1400" height="1867" loading="lazy" alt="いちごとクリームをはさんだヴィクトリアケーキ"><figcaption>写真はイメージです</figcaption></figure><div class="lists">
 <div><h3>紅茶</h3><dl class="menu">
 <div><dt>イングリッシュブレックファスト</dt><dd>1,000円</dd></div><div><dt>アールグレイ</dt><dd>1,000円</dd></div>
 <div><dt>ダージリンティー</dt><dd>1,000円</dd></div><div><dt>ロイヤルミルクティー</dt><dd>1,000円</dd></div></dl></div>
 <div><h3>ケーキと焼き菓子</h3><dl class="menu">
 <div><dt>ヴィクトリアケーキ</dt><dd>800円</dd></div><div><dt>スコーン(クリームとジャム)</dt><dd>800円</dd></div>
 <div><dt>キャロットケーキ</dt><dd>800円</dd></div><div><dt>レモンドリズルケーキ</dt><dd>800円</dd></div></dl></div>
-</div><p class="set"><b>クリームティー</b><span>スコーンと、ポットの紅茶のセット</span><span>1,500円</span></p></div></section>
+</div></div><div class="gallery">
+<figure><img src="scone.jpg" loading="lazy" alt="ジャムとクリームを添えたスコーン"><figcaption>スコーン</figcaption></figure>
+<figure><img src="carrot-cake.jpg" loading="lazy" alt="くるみをのせたキャロットケーキ"><figcaption>キャロットケーキ</figcaption></figure>
+<figure><img src="lemon-cake.jpg" loading="lazy" alt="輪切りのレモンを添えたレモンケーキ"><figcaption>レモンドリズルケーキ</figcaption></figure>
+</div><p class="note">写真はイメージです</p><p class="set"><b>クリームティー</b><span>スコーンと、ポットの紅茶のセット</span><span>1,500円</span></p></div></section>
 
 
 <section id="info"><div class="wrap"><h2>お店の情報</h2><dl class="info">
